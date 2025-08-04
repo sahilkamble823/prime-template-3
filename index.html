@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeindRollers - Premium Folding Rollers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        .sub-dropdown:hover .sub-dropdown-menu {
+            display: block;
+        }
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1581093450021-4a7360e5fd4a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-blue-700 mr-2">
+                        <i class="fas fa-roller"></i>
+                    </div>
+                    <a href="#" class="text-2xl font-bold text-gray-800">PrimeindRollers</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <nav>
+                        <ul class="flex space-x-8">
+                            <li><a href="#" class="text-blue-600 font-medium hover:text-blue-800">Home</a></li>
+                            
+                            <li class="dropdown relative">
+                                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                                    Folding Rollers
+                                    <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                                </a>
+                                <ul class="dropdown-menu absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-48">
+                                    <li class="sub-dropdown relative">
+                                        <a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700 flex justify-between items-center">
+                                            Industrial Rollers
+                                            <i class="fas fa-chevron-right text-xs"></i>
+                                        </a>
+                                        <ul class="sub-dropdown-menu absolute hidden bg-white shadow-lg rounded-md left-full top-0 py-2 w-48">
+                                            <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Heavy Duty</a></li>
+                                            <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Standard Duty</a></li>
+                                            <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Light Duty</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Commercial Rollers</a></li>
+                                    <li class="sub-dropdown relative">
+                                        <a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700 flex justify-between items-center">
+                                            Specialty Rollers
+                                            <i class="fas fa-chevron-right text-xs"></i>
+                                        </a>
+                                        <ul class="sub-dropdown-menu absolute hidden bg-white shadow-lg rounded-md left-full top-0 py-2 w-48">
+                                            <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Heat Resistant</a></li>
+                                            <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Corrosion Resistant</a></li>
+                                            <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Food Grade</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            
+                            <li class="dropdown relative">
+                                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                                    Accessories
+                                    <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                                </a>
+                                <ul class="dropdown-menu absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-48">
+                                    <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Roller Stands</a></li>
+                                    <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Mounting Kits</a></li>
+                                    <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Replacement Parts</a></li>
+                                    <li><a href="#" class="px-4 py-2 hover:bg-gray-100 block text-gray-700">Maintenance Tools</a></li>
+                                </ul>
+                            </li>
+                            
+                            <li><a href="#" class="text-gray-700 hover:text-blue-600 font-medium">About Us</a></li>
+                            <li><a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <!-- <div class="flex items-center space-x-4">
+                    <a href="#" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-search"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                    <button class="md:hidden text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div> -->
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden bg-white py-2 px-4 shadow-lg hidden">
+            <ul class="space-y-2">
+                <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Home</a></li>
+                
+                <li>
+                    <a href="#" class="block py-2 text-gray-700 hover:text-blue-600 flex justify-between items-center">
+                        Folding Rollers
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="pl-4 hidden">
+                        <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Industrial Rollers</a></li>
+                        <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Commercial Rollers</a></li>
+                        <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Specialty Rollers</a></li>
+                    </ul>
+                </li>
+                
+                <li>
+                    <a href="#" class="block py-2 text-gray-700 hover:text-blue-600 flex justify-between items-center">
+                        Accessories
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="pl-4 hidden">
+                        <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Roller Stands</a></li>
+                        <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Mounting Kits</a></li>
+                        <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Replacement Parts</a></li>
+                    </ul>
+                </li>
+                
+                <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">About Us</a></li>
+                <li><a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Premium Folding Rollers</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Innovative solutions for industrial and commercial applications. Built to last with precision engineering.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300">View Products</a>
+                <a href="#" class="bg-transparent hover:bg-white hover:text-blue-800 text-white font-bold py-3 px-8 border-2 border-white rounded-lg transition duration-300">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why Choose PrimeindRollers?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Our folding rollers are designed with cutting-edge technology to deliver unmatched performance and durability.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg text-center hover:shadow-lg transition duration-300">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Precision Engineering</h3>
+                    <p class="text-gray-600">Each roller is crafted with exacting standards to ensure smooth operation and long-lasting performance.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-lg text-center hover:shadow-lg transition duration-300">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Durable Construction</h3>
+                    <p class="text-gray-600">Made from high-grade materials that withstand the toughest industrial environments.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-lg text-center hover:shadow-lg transition duration-300">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Easy Maintenance</h3>
+                    <p class="text-gray-600">Designed for quick folding and easy access to all components for maintenance and cleaning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Folding Roller Products</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Browse our selection of high-quality folding rollers for various applications.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80" alt="Heavy Duty Folding Roller" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded-full">NEW</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-800 mb-1">Heavy Duty Folding Roller</h3>
+                        <p class="text-gray-600 text-sm mb-3">For industrial applications requiring maximum strength</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">$249.99</span>
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold py-2 px-4 rounded transition duration-300">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80" alt="Commercial Folding Roller" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-800 mb-1">Commercial Folding Roller</h3>
+                        <p class="text-gray-600 text-sm mb-3">Perfect for warehouses and distribution centers</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">$189.99</span>
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold py-2 px-4 rounded transition duration-300">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80" alt="Food Grade Folding Roller" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full">SALE</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-800 mb-1">Food Grade Folding Roller</h3>
+                        <p class="text-gray-600 text-sm mb-3">Certified for food processing and packaging</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">$219.99</span>
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold py-2 px-4 rounded transition duration-300">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80" alt="Light Duty Folding Roller" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-800 mb-1">Light Duty Folding Roller</h3>
+                        <p class="text-gray-600 text-sm mb-3">For light industrial and commercial applications</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">$149.99</span>
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold py-2 px-4 rounded transition duration-300">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-8 rounded-lg transition duration-300">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Our Customers Say</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Don't just take our word for it - hear from our satisfied customers.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"The heavy duty folding rollers from PrimeindRollers have transformed our production line. They're incredibly durable and the folding mechanism makes maintenance a breeze."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 mr-4 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John D." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">John D.</h4>
+                            <p class="text-sm text-gray-600">Manufacturing Supervisor</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"We've been using PrimeindRollers's commercial rollers in our warehouse for over 2 years now. They've held up perfectly despite constant use and heavy loads."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 mr-4 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah K." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Sarah K.</h4>
+                            <p class="text-sm text-gray-600">Logistics Manager</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"The food grade rollers were exactly what we needed for our packaging line. They meet all safety standards and the folding feature helps with sanitation."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 mr-4 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Michael T." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Michael T.</h4>
+                            <p class="text-sm text-gray-600">Food Production Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-blue-700 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Upgrade Your Operations?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Contact us today to discuss your folding roller needs and get a custom quote.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-8 rounded-lg transition duration-300">Get a Quote</a>
+                <a href="#" class="bg-transparent hover:bg-blue-800 text-white font-bold py-3 px-8 border-2 border-white rounded-lg transition duration-300">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="text-2xl font-bold text-blue-400 mr-2">
+                            <i class="fas fa-roller"></i>
+                        </div>
+                        <a href="#" class="text-2xl font-bold">PrimeindRollers</a>
+                    </div>
+                    <p class="text-gray-400 mb-4">Innovative folding roller solutions for industrial and commercial applications since 1995.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Products</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Accessories</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Products</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Industrial Rollers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Commercial Rollers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Specialty Rollers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Roller Stands</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Mounting Kits</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-blue-400"></i>
+                            <span>123 Industrial Park, Suite 456<br>Springfield, ST 12345</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-blue-400"></i>
+                            <span>(800) 555-ROLL</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-blue-400"></i>
+                            <span>sales@PrimeindRollers.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 mb-4 md:mb-0">© 2023 PrimeindRollers. All rights reserved.</p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('button').addEventListener('click', function() {
+            const mobileMenu = document.querySelector('.md\\:hidden.bg-white');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Mobile submenu toggle
+        document.querySelectorAll('.md\\:hidden.bg-white li > a').forEach(link => {
+            if (link.nextElementSibling && link.nextElementSibling.tagName === 'UL') {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const submenu = this.nextElementSibling;
+                    submenu.classList.toggle('hidden');
+                    
+                    // Toggle chevron icon
+                    const icon = this.querySelector('i');
+                    if (icon) {
+                        if (icon.classList.contains('fa-chevron-down')) {
+                            icon.classList.remove('fa-chevron-down');
+                            icon.classList.add('fa-chevron-up');
+                        } else {
+                            icon.classList.remove('fa-chevron-up');
+                            icon.classList.add('fa-chevron-down');
+                        }
+                    }
+                });
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
